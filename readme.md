@@ -39,16 +39,6 @@ The goal is to improve traffic flow, reduce waiting time, and minimize congestio
 
 ---
 
-## 📂 Repository Structure
-
-```
-Traffic-Signal-Control-System/
-│
-├── source_code/
-├── images/
-├── report.pdf
-├── requirements.txt
-└── README.md
 ```
 
 ---

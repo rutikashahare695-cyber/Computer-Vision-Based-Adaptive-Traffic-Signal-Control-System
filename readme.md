@@ -39,7 +39,6 @@ The goal is to improve traffic flow, reduce waiting time, and minimize congestio
 
 ---
 
-```
 
 ---
 
